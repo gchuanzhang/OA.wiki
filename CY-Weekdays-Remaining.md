@@ -1,4 +1,4 @@
-### Remaining Weekdays
+### CY Weekdays Remaining
 #### Description:
 ###### - To calculate the number of weekdays remaining CY.
 ###### - Built on top of CY Days Remaining, filtering out weekends and holidays.
