@@ -1,0 +1,3 @@
+# Date Switch
+#### - To determine whether the date of one row is before or after a given date
+#### - Used in Payroll Projection: if a given payroll date is before today's date, show the actual amount, else show the prediction.
