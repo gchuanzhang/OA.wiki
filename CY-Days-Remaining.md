@@ -1,4 +1,4 @@
-### Remaining Days
+### CY Days Remaining
 #### Description:
 ###### - To calculate the number of days remaining CY.
 ###### - Used in Max Risk calculator.
